@@ -83,7 +83,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <span class="pill">Jhonathan Lopes Américo — JLA NEGÓCIOS E OUTROS</span>
 <h1>Simule <span class="g">sem pagar nada</span></h1>
 <p class="lead">Empréstimo, FGTS, consignado, cartão, cashback e investimentos — pelos canais oficiais de cada instituição. A JLA indica, a instituição analisa e decide. <strong>Sem promessa de aprovação.</strong> Maiores de 18 anos.</p>
-<div class="cta">
+<div class="cta"><a class="btn gold" href="#solicitar">Simular nos bancos</a>
 <a class="btn gold" href="https://is.gd/jlanegocios" target="_blank" rel="noopener">🛒 Loja oficial JLA</a>
 <a class="btn ghost" href="https://chat.whatsapp.com/GuxktMiqsMME8ND1HYLu7q" target="_blank" rel="noopener">Grupo de ofertas no WhatsApp</a>
 </div>
@@ -97,7 +97,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 
 <section class="formcard" id="simular" aria-label="Formulário de simulação">
 <h2>Simule sem pagar nada</h2>
-<p>Preencha aqui e fale com a Janaína, atendente virtual da JLA. Depois do envio, as instituições aparecem nesta página.</p>
+<p>Preencha aqui e fale com a JLA, atendente virtual da JLA. Depois do envio, as instituições aparecem nesta página.</p>
 <form id="sim">
 <div class="grid2">
 <div><label for="nome">Nome</label><input id="nome" required autocomplete="given-name" placeholder="Seu nome"></div>
@@ -111,7 +111,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <select id="perfil"><option>CLT (carteira assinada)</option><option>Aposentado / pensionista</option><option>Servidor público</option><option>Autônomo</option><option>Outro</option></select>
 <label for="valor">Valor que quer simular (R$)</label><input id="valor" required inputmode="decimal" placeholder="Ex.: 5.000">
 <label class="check"><input id="consent" type="checkbox" required><span>Autorizo a JLA Negócios a me chamar no WhatsApp sobre esta simulação. Maior de 18 anos.</span></label>
-<button class="btn" type="submit">Enviar pra Janaína no WhatsApp →</button>
+<button class="btn" type="submit">Enviar pra JLA no WhatsApp →</button>
 </form>
 <div class="note"><strong>Sem CPF e sem senha aqui.</strong> CPF, documentos e contrato só no site/app oficial da instituição.</div>
 <div class="warn"><strong>Segurança:</strong> a JLA nunca pede senha de banco e nunca cobra taxa antecipada pra liberar crédito. Se pedirem, não digite e não pague.</div>
@@ -121,7 +121,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <main>
 <div class="trust">
 <div><b>1 · Você simula</b><p>Nome, WhatsApp, tipo e valor. Nada de documento nesta página.</p></div>
-<div><b>2 · Janaína atende</b><p>Atendente virtual da JLA confirma o que você quer e direciona.</p></div>
+<div><b>2 · JLA atende</b><p>Atendente virtual da JLA confirma o que você quer e direciona.</p></div>
 <div><b>3 · Instituição decide</b><p>Análise, contrato e condições só no canal oficial dela.</p></div>
 <div><b>4 · Você compara</b><p>CET, parcela, total e prazo antes de contratar qualquer crédito.</p></div>
 </div>
@@ -228,7 +228,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <div class="shead"><h2>Como são os trâmites</h2><p>Quem apresenta o quê, sem surpresa: dado de identidade só na tela oficial da instituição — nunca nesta página.</p></div>
 <div class="steps">
 <div class="step"><span class="num">1</span><h3>Você pede a simulação</h3><p>Nome, WhatsApp, tipo e valor no formulário acima.</p></div>
-<div class="step"><span class="num">2</span><h3>Janaína direciona</h3><p>Atendimento virtual declarado, pelo WhatsApp oficial da JLA.</p></div>
+<div class="step"><span class="num">2</span><h3>JLA direciona</h3><p>Atendimento virtual declarado, pelo WhatsApp oficial da JLA.</p></div>
 <div class="step"><span class="num">3</span><h3>Instituição apresenta</h3><p>Condições, CET, parcela, total, prazo e contrato no canal oficial.</p></div>
 <div class="step"><span class="num">4</span><h3>Você decide</h3><p>Só contrata se fizer sentido. Sem taxa antecipada, sem pressão.</p></div>
 </div>
@@ -261,7 +261,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 </div>
 <p>Divulgação de parceiros afiliados: a JLA pode ganhar comissão, sem custo extra pra você. Não somos banco, correspondente bancário nem corretora autorizada. Sem promessa de aprovação, limite, desconto ou ganho. Maiores de 18 anos. Atualizado em 27/12/2026.</p>
 </div></footer>
-<a class="floatwa" href="https://wa.me/5517988004381?text=Ol%C3%A1%2C%20Jana%C3%ADna!%20Quero%20simular%20sem%20pagar%20nada.%20(C%C3%B3digo%3A%20CREDITO)" target="_blank" rel="noopener">WhatsApp da Janaína</a>
+<a class="floatwa" href="https://wa.me/5517988004381?text=Ol%C3%A1%2C%20Jana%C3%ADna!%20Quero%20simular%20sem%20pagar%20nada.%20(C%C3%B3digo%3A%20CREDITO)" target="_blank" rel="noopener">WhatsApp da JLA</a>
 
 <script>
 var filtro='todos';
@@ -294,7 +294,7 @@ document.getElementById('sim').addEventListener('submit',function(e){
       prod=document.getElementById('produto').value,
       perfil=document.getElementById('perfil').value,
       valor=document.getElementById('valor').value.trim();
-  var msg='Olá, Janaína! Sou '+nome+(sob?' '+sob:'')+'. Quero simular: '+prod+' de R$ '+valor+'. Sou '+perfil+'. Meu WhatsApp: '+whats+(email?'. Meu e-mail: '+email:'')+'. Autorizo contato sobre esta simulação e oportunidades de crédito compatíveis. (Código: CREDITO)';
+  var msg='Olá, JLA! Sou '+nome+(sob?' '+sob:'')+'. Quero simular: '+prod+' de R$ '+valor+'. Sou '+perfil+'. Meu WhatsApp: '+whats+(email?'. Meu e-mail: '+email:'')+'. Autorizo contato sobre esta simulação e oportunidades de crédito compatíveis. (Código: CREDITO)';
   var box=document.getElementById('instituicoes');
   box.hidden=false; document.body.classList.remove('gate'); aplicar();
   window.open('https://wa.me/5517988004381?text='+encodeURIComponent(msg),'_blank');
