@@ -72,7 +72,7 @@ body.gate .nav,body.gate .stats,body.gate .lead,body.gate .cta,body.gate .trust,
 body.gate .hero{min-height:100vh;display:flex;align-items:center}
 </style>
 </head>
-<body class="gate">
+<body>
 <header class="topbar"><div class="in">
 <div class="logo">JLA <b>NEGÓCIOS</b> E OUTROS</div>
 <nav class="nav"><a href="#simular">Simular</a><a href="#instituicoes">Instituições</a><a href="#legal">Legalidade</a><a href="https://is.gd/jlanegocios" target="_blank" rel="noopener">Loja oficial</a></nav>
@@ -83,7 +83,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <span class="pill">Jhonathan Lopes Américo — JLA NEGÓCIOS E OUTROS</span>
 <h1>Simule <span class="g">sem pagar nada</span></h1>
 <p class="lead">Empréstimo, FGTS, consignado, cartão, cashback e investimentos — pelos canais oficiais de cada instituição. A JLA indica, a instituição analisa e decide. <strong>Sem promessa de aprovação.</strong> Maiores de 18 anos.</p>
-<div class="cta"><a class="btn gold" href="#solicitar">Simular nos bancos</a>
+<div class="cta"><a class="btn gold" href="#instituicoes">Simular nos bancos</a>
 <a class="btn gold" href="https://is.gd/jlanegocios" target="_blank" rel="noopener">🛒 Loja oficial JLA</a>
 <a class="btn ghost" href="https://chat.whatsapp.com/GuxktMiqsMME8ND1HYLu7q" target="_blank" rel="noopener">Grupo de ofertas no WhatsApp</a>
 </div>
@@ -98,7 +98,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <section class="formcard" id="simular" aria-label="Formulário de simulação">
 <h2>Simule sem pagar nada</h2>
 <p>Preencha aqui e fale com a JLA, atendente virtual da JLA. Depois do envio, as instituições aparecem nesta página.</p>
-<form id="sim">
+<div style="display:grid;gap:12px"><a class="btn gold" href="#instituicoes">Solicitar empréstimo</a><a class="btn" style="background:#16a34a;color:#fff" href="#instituicoes">Solicitar cartão</a></div><form id="sim" hidden>
 <div class="grid2">
 <div><label for="nome">Nome</label><input id="nome" required autocomplete="given-name" placeholder="Seu nome"></div>
 <div><label for="sobrenome">Sobrenome</label><input id="sobrenome" autocomplete="family-name" placeholder="Seu sobrenome"></div>
@@ -126,7 +126,7 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <div><b>4 · Você compara</b><p>CET, parcela, total e prazo antes de contratar qualquer crédito.</p></div>
 </div>
 
-<div id="instituicoes" hidden>
+<div id="instituicoes">
 <section class="tools" aria-label="Buscar instituições">
 <h2>🔎 Todas as instituições e contratos</h2>
 <p style="color:#475569">Busque pelo nome ou filtre por categoria. Encartes visuais da JLA — sem logo falso: o botão leva ao canal oficial de cada instituição.</p>
