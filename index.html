@@ -107,6 +107,8 @@ body.gate .hero{min-height:100vh;display:flex;align-items:center}
 <label for="email">E-mail (opcional)</label><input id="email" type="email" autocomplete="email" placeholder="voce@email.com">
 <label for="produto">O que você quer simular?</label>
 <select id="produto"><option>Empréstimo pessoal</option><option>Saque / Antecipação FGTS</option><option>Consignado</option><option>Cartão de crédito</option><option>Cashback</option><option>Investimento</option><option>Seguro de vida</option></select>
+<label for="perfil">Você é</label>
+<select id="perfil"><option>CLT (carteira assinada)</option><option>Aposentado / pensionista</option><option>Servidor público</option><option>Autônomo</option><option>Outro</option></select>
 <label for="valor">Valor que quer simular (R$)</label><input id="valor" required inputmode="decimal" placeholder="Ex.: 5.000">
 <label class="check"><input id="consent" type="checkbox" required><span>Autorizo a JLA Negócios a me chamar no WhatsApp sobre esta simulação. Maior de 18 anos.</span></label>
 <button class="btn" type="submit">Enviar pra Janaína no WhatsApp →</button>
@@ -290,8 +292,9 @@ document.getElementById('sim').addEventListener('submit',function(e){
       whats=document.getElementById('whats').value.trim(),
       email=document.getElementById('email').value.trim(),
       prod=document.getElementById('produto').value,
+      perfil=document.getElementById('perfil').value,
       valor=document.getElementById('valor').value.trim();
-  var msg='Olá, Janaína! Sou '+nome+(sob?' '+sob:'')+'. Quero simular: '+prod+' de R$ '+valor+'. Meu WhatsApp: '+whats+(email?'. Meu e-mail: '+email:'')+'. Autorizo contato sobre esta simulação. (Código: CREDITO)';
+  var msg='Olá, Janaína! Sou '+nome+(sob?' '+sob:'')+'. Quero simular: '+prod+' de R$ '+valor+'. Sou '+perfil+'. Meu WhatsApp: '+whats+(email?'. Meu e-mail: '+email:'')+'. Autorizo contato sobre esta simulação e oportunidades de crédito compatíveis. (Código: CREDITO)';
   var box=document.getElementById('instituicoes');
   box.hidden=false; document.body.classList.remove('gate'); aplicar();
   window.open('https://wa.me/5517988004381?text='+encodeURIComponent(msg),'_blank');
